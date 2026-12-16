@@ -2,7 +2,7 @@
 
 A data preparation and exploratory analysis project in Python. I cleaned the AI Layoffs Register, explored it with statistics and graphs, and answered 4 questions about how AI-related layoffs changed over time.
 
-![Layoffs per year](images/layoffs-per-year.png)
+![Layoffs per year](layoffs-per-year.png)
 
 ## Dataset
 
